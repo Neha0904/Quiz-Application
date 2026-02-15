@@ -1,0 +1,23 @@
+This means you don’t need to register an admin manually.
+
+Username: admin
+
+Password: admin123
+
+Role: Admin (select in dropdown during login)
+
+Logging in as Admin
+
+Go to login.html
+
+Enter:
+
+Username: admin
+
+Password: admin123
+
+Role: Admin
+
+Click Login → It redirects you to admin.html
+
+Now you can Add / Update / Delete questions for all categories.

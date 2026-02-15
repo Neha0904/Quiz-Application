@@ -1,0 +1,125 @@
+/* ================= Body and Container ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #FFDEE9, #B5FFFC, #FFC3A0);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffffee;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= Headings ================= */
+h1 { text-align:center; color:#1B1464; font-size:36px; margin-bottom:10px; text-shadow:1px 1px #fff; }
+h2 { text-align:center; color:#833AB4; font-size:24px; margin-bottom:20px; }
+
+/* ================= Buttons ================= */
+button {
+    padding:12px 28px;
+    margin:5px;
+    border:none;
+    border-radius:12px;
+    background: linear-gradient(135deg, #F7971E, #FFD200);
+    color:#fff;
+    font-weight:600;
+    font-size:16px;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #FFD200, #F7971E);
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ================= Inputs & Selects ================= */
+input, select, textarea {
+    width:100%;
+    padding:14px;
+    margin:8px 0 18px 0;
+    border-radius:12px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+    font-size:16px;
+    transition:0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color:#FF6F61;
+    box-shadow:0 0 10px rgba(255,111,97,0.5);
+}
+
+/* ================= Question Cards ================= */
+.question-card {
+    border-bottom:2px solid #FF6F61;
+    padding:18px 15px;
+    margin-bottom:12px;
+    background: linear-gradient(135deg, #FFF1F1, #E0FCFF);
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.option {
+    display:block;
+    margin-bottom:12px;
+    padding:10px 15px;
+    border-radius:12px;
+    background:#FFE6F0;
+    cursor:pointer;
+    transition:0.3s ease;
+    font-weight:500;
+}
+
+.option:hover { background:#FFB6C1; }
+
+.option.correct { background:#27ae60; color:#fff; }
+.option.wrong { background:#e74c3c; color:#fff; }
+
+/* ================= Admin Actions ================= */
+.admin-actions button { background:#833AB4; margin-right:8px; }
+.admin-actions button:hover { background:#6a1b9a; }
+
+/* ================= Timer ================= */
+.timer {
+    font-weight:bold;
+    color:#FF3D00;
+    float:right;
+    font-size:18px;
+    background:#FFF5E6;
+    padding:5px 12px;
+    border-radius:12px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ================= Result ================= */
+#result {
+    text-align:center;
+    font-size:24px;
+    font-weight:bold;
+    color:#27ae60;
+    margin-top:20px;
+    padding:15px;
+    border-radius:12px;
+    background:#DFF6DD;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= Links ================= */
+a { color:#FF6F61; text-decoration:none; font-weight:bold; }
+a:hover { text-decoration:underline; }
+
+/* ================= Responsive ================= */
+@media screen and (max-width:600px){
+    .container { padding:20px; }
+    button { width:100%; margin:10px 0; }
+    .timer { float:none; display:block; text-align:center; margin-bottom:10px; }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Admin Panel</h1>
+    <h2>Add / Update Questions</h2>
+
+    <select id="category">
+        <option value="">Select Category</option>
+        <option value="aptitude">Aptitude</option>
+        <option value="pseudocode">Pseudocode</option>
+        <option value="verbal">Verbal Reasoning</option>
+        <option value="reasoning">Reasoning</option>
+    </select>
+
+    <input type="text" id="question" placeholder="Enter Question">
+    <input type="text" id="option1" placeholder="Option 1">
+    <input type="text" id="option2" placeholder="Option 2">
+    <input type="text" id="option3" placeholder="Option 3">
+    <input type="text" id="option4" placeholder="Option 4">
+
+    <select id="answer">
+        <option value="">Select Correct Option</option>
+        <option value="option1">Option 1</option>
+        <option value="option2">Option 2</option>
+        <option value="option3">Option 3</option>
+        <option value="option4">Option 4</option>
+    </select>
+
+    <button id="add-question">Add Question</button>
+    <button id="update-question" style="display:none;">Update Question</button>
+    <button id="logout-btn" style="background:#e74c3c;">Logout</button>
+
+    <h2>Existing Questions</h2>
+    <div id="questions-list"></div>
+</div>
+
+<script src="script.js"></script>
+<script>
+const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+if(!currentUser || currentUser.role!=='admin'){ alert("Access denied"); window.location.href='login.html'; }
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Login</h1>
+
+    <h2>Student / Admin</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <select id="role">
+        <option value="">Select Role</option>
+        <option value="student">Student</option>
+        <option value="admin">Admin</option>
+    </select>
+    <button id="login-btn">Login</button>
+
+    <p>New Student? <a href="register.html">Register Here</a></p>
+    <p id="login-msg" style="color:red;"></p>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>
